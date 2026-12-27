@@ -442,3 +442,18 @@
   .reveal { filter: none; }
   .tools-marquee { overflow-x: auto; }
 }
+
+/* ---------- Logo mark ---------- */
+.nav-logo { display: inline-block; white-space: nowrap; }
+.nav-logo-mark {
+  display: inline-block;
+  vertical-align: middle;
+  margin: -5px 10px 0 0;
+  width: 36px;
+  height: 36px;
+  filter: drop-shadow(0 0 10px rgba(255, 90, 95, 0.45));
+  transition: transform 0.5s var(--ease-back), filter 0.4s;
+}
+.nav-logo:hover .nav-logo-mark { transform: scale(1.12) rotate(-6deg); filter: drop-shadow(0 0 16px rgba(255, 106, 61, 0.8)); }
+footer .nav-logo-mark { width: 32px; height: 32px; }
+@media (max-width: 480px) { .nav-logo { font-size: 1.3rem; } .nav-logo-mark { width: 30px; height: 30px; margin-right: 8px; } }

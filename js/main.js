@@ -132,7 +132,7 @@ contactForm?.addEventListener('submit', (e) => {
 
   const formData = new FormData(contactForm);
 
-  fetch('https://formsubmit.co/ajax/mariemjammeli99@gmail.com', {
+  fetch('https://formsubmit.co/ajax/techflowstn@gmail.com', {
     method: 'POST',
     body: formData,
     headers: {
